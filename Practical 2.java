@@ -1,7 +1,7 @@
 // write a java program to store the names of 5 students in a string array & display all the names using the array.
 // practical 2
 
-public class students_array {
+class students_array {
     public static void main(String[] args) {
         String[] students = {"Alice", "Bob", "Charlie", "David", "Eva"};
 
@@ -10,3 +10,4 @@ public class students_array {
         }
     }
 }
+

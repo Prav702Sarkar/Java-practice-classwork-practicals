@@ -14,7 +14,7 @@ class Student {
 }
 
 
-public class access_modifiers {
+class access_modifiers {
     public static void main(String[] args) {
 
         Student s = new Student();
@@ -25,4 +25,5 @@ public class access_modifiers {
         System.out.println("Public: " + s.d);
     }
 }
+
 

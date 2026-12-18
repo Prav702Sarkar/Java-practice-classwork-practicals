@@ -2,7 +2,7 @@
 
 import java.util.Scanner;
 
-public class method_overloading {
+class method_overloading {
 
     // Area of a square
     static int area(int side) {
@@ -41,3 +41,4 @@ public class method_overloading {
         scanner.close();
     }
 }
+

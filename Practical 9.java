@@ -3,7 +3,7 @@
 
 import java.util.Scanner;
 
-public class while_loop {
+class while_loop {
 	public static void main(String[] args) {
 		Scanner scanner = new Scanner(System.in);
 		String correctPassword = "java123";
@@ -22,3 +22,4 @@ public class while_loop {
 		scanner.close();
 	}
 }
+

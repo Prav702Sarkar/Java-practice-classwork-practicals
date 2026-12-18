@@ -3,7 +3,7 @@ Program 13: Write a simple Java program that shows how variable shadowing works 
 constructor when you do not use this keyword.
 */
 
-public class constructor_shadowing {
+class constructor_shadowing {
 
     int number;
 
@@ -21,3 +21,4 @@ public class constructor_shadowing {
         object.display();
     }
 }
+

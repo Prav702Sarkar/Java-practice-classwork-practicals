@@ -1,7 +1,7 @@
 // Program 4 : WAP to demonstrate the use of arithmetic, assignment, comparison,
 // logical, and bitwise operators. Display the result of each operation.
 
-public class multiple_operators {
+class multiple_operators {
     public static void main(String[] args) {
         int a = 10;
         int b = 3;
@@ -36,3 +36,4 @@ public class multiple_operators {
         System.out.println("a ^ b: " + (a ^ b));
     }
 }
+

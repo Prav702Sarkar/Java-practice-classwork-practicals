@@ -20,10 +20,11 @@ class College implements Student, Sports {
     }
 }
 
-public class Multiple_Inheritance {
+class Multiple_Inheritance {
     public static void main(String[] args) {
         College c = new College();
         c.study();
         c.play();
     }
 }
+

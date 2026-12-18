@@ -2,7 +2,7 @@
 // and marks. Create three objects and display the details of the
 // student with the highest marks.
 
-public class class_object_name {
+class class_object_name {
 
     static class Student {
         String name;
@@ -41,3 +41,4 @@ public class class_object_name {
         highestMarksStudent.displayDetails();
     }
 }
+

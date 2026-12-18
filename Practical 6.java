@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class if_else {
+class if_else {
 	public static void main(String[] args) {
 		Scanner scanner = new Scanner(System.in);
 		System.out.print("Enter your age: ");
@@ -37,3 +37,4 @@ public class if_else {
 		scanner.close();
 	}
 }
+

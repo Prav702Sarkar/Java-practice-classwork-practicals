@@ -178,8 +178,8 @@ Create two interfaces, `Student` and `Sports`, and implement both in a class `Co
 
 **Example:**
 ```bash
-javac hello_world.java
-java hello_world
+javac "Practical 1.1.java"
+java "Practical 1.1"
 ```
 
 > **Note:** The `.gitignore` file excludes all `.class` files from version control.
@@ -192,29 +192,29 @@ java hello_world
 practical/
 ├── README.md
 ├── .gitignore
-├── hello_world.java
-├── Practical1.java
-├── datatypes_premitive.java
-├── students_array.java
-├── int_to_double.java
-├── multiple_operators.java
-├── add_int.java
-├── if_else.java
-├── invalidMonth.java
-├── logical_statements.java
-├── while_loop.java
-├── class_object_name.java
-├── access_modifiers.java
-├── class_object.java
-├── constructor_shadowing.java
-├── method_overloading.java
-├── method_overriding.java
-├── InheritanceDemo.java
-├── Multiple_Inheritance.java
-├── Person.java
-├── Student.java
-├── Result.java
-├── Teacher.java
+├── Practical 1.1.java
+├── Practical 1.2.java
+├── Practical 1.3.java
+├── Practical 2.java
+├── Practical 3.java
+├── Practical 4.java
+├── Practical 5.java
+├── Practical 6.java
+├── Practical 7.java
+├── Practical 8.java
+├── Practical 9.java
+├── Practical 10.java
+├── Practical 11.java
+├── Practical 12.java
+├── Practical 13.java
+├── Practical 14.1.java
+├── Practical 14.2.java
+├── Practical 15.1.java
+├── Practical 15.2.java
+├── Practical 15.3.java
+├── Practical 15.4.java
+├── Practical 15.5.java
+├── Practical 16.java
 └── userdefinedpackage/
     └── Car.java
 ```

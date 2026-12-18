@@ -1,6 +1,6 @@
 // practical 1
 
-public class datatypes_premitive {
+class datatypes_premitive {
 	public static void main(String[] args) {
 		String studentName = "Aarav Sharma";
 		char section = 'A';
@@ -25,3 +25,4 @@ public class datatypes_premitive {
 		System.out.println("Hosteller: " + isHosteller);
 	}
 }
+

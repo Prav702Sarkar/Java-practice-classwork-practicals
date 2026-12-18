@@ -1,6 +1,6 @@
 // practical 3
 
-public class int_to_double {
+class int_to_double {
     public static void main(String[] args) {
         int numInt = 25;
         double numDouble = 15.75;
@@ -18,3 +18,4 @@ public class int_to_double {
         System.out.println("Converted double to int: " + doubleToInt);
     }
 }
+

@@ -2,7 +2,7 @@
 
 // e) Create objects of Student, Result, and Teacher and call their respective methods.
 
-public class InheritanceDemo {
+class InheritanceDemo {
     public static void main(String[] args) {
         // Single Inheritance: Student -> Person
         Student student = new Student();
@@ -31,3 +31,4 @@ public class InheritanceDemo {
         teacher.displayTeacher();
     }
 }
+

@@ -3,7 +3,7 @@
 
 import java.util.Scanner;
 
-public class invalidMonth {
+class invalidMonth {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.print("Enter month number (1-12): ");
@@ -58,3 +58,4 @@ public class invalidMonth {
         scanner.close();
     }
 }
+

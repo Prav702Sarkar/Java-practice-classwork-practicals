@@ -16,10 +16,11 @@ class Circle extends Shape {
     }
 }
 
-public class method_overriding {
+class method_overriding {
 
     public static void main(String[] args) {
         Shape shape = new Circle();
         shape.draw();
     }
 }
+

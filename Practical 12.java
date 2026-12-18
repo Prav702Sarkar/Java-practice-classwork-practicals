@@ -6,7 +6,7 @@ package to create an object and execute the method.
 
 import userdefinedpackage.Car;
 
-public class class_object {
+class class_object {
     public static void main(String[] args) {
         Car car = new Car();
 
@@ -15,3 +15,4 @@ public class class_object {
         car.accelerate();
     }
 }
+
